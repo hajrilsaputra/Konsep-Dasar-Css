@@ -1,0 +1,191 @@
+/* PALET: Hitam Pekat (#0D0D0D), Ungu Gelap (#4A148C), Ungu Aksen Cerah (#E040FB), Putih/Abu (#F0F0F0) */
+
+/* KEYFRAME UNTUK EFEK CAHAYA */
+@keyframes pulse {
+    0% { transform: scale(1); box-shadow: 0 0 0 rgba(207, 21, 240, 0.4); }
+    70% { transform: scale(1.02); box-shadow: 0 0 20px rgba(224, 64, 251, 0.7); }
+    100% { transform: scale(1); box-shadow: 0 0 0 rgba(224, 64, 251, 0.4); }
+}
+
+/* Pengaturan Dasar */
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #0D0D0D; 
+    color: #F0F0F0; 
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+/* KODE BARU: Pengganti Gradien Teks (Tidak Eror) */
+.highlight {
+    color: #E040FB; /* Warna ungu solid yang aman */
+    font-weight: 700;
+}
+
+a {
+    color: #E040FB;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: #7C4DFF;
+}
+
+/* NAVIGASI BAR */
+.navbar {
+    position: sticky;
+    top: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 10%;
+    background-color: rgba(13, 13, 13, 0.95);
+    backdrop-filter: blur(5px);
+    z-index: 1000;
+    border-bottom: 1px solid #4A148C;
+}
+
+.nav-logo {
+    font-size: 1.5em;
+    font-weight: 900;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+}
+
+.nav-links li {
+    margin-left: 25px;
+}
+
+/* BAGIAN HERO */
+.hero {
+    padding: 100px 20px;
+    text-align: center;
+    background: radial-gradient(circle at center, rgba(74, 20, 140, 0.1) 0%, rgba(13, 13, 13, 1) 70%); 
+}
+
+.hero h1 {
+    font-size: 3.5em;
+    margin-bottom: 0.1em;
+}
+
+.hero h2 {
+    font-size: 1.3em;
+    margin-top: 5px;
+    font-weight: 400;
+}
+
+/* FOTO PROFIL */
+.profile-photo img {
+    width: 160px;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid #E040FB;
+    animation: pulse 3s infinite alternate; 
+}
+
+/* TOMBOL CTA BESAR (Gradien Aman di sini) */
+.cta-button {
+    display: inline-block;
+    padding: 12px 30px;
+    border-radius: 50px;
+    margin-top: 30px;
+    font-weight: 700;
+    background: linear-gradient(45deg, #E040FB, #7C4DFF); 
+    color: #0D0D0D;
+    transition: transform 0.3s ease;
+}
+
+.cta-button:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(124, 77, 255, 0.5);
+}
+
+/* BAGIAN KONTEN (SECTIONS) */
+.section {
+    padding: 80px 10%;
+    text-align: center;
+}
+
+.section h3 {
+    font-size: 2.2em;
+    margin-bottom: 40px;
+    color: #E040FB;
+}
+
+/* GRID KEAHLIAN */
+.skills-grid {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.skill-item {
+    background-color: #1A1A1A;
+    padding: 8px 20px;
+    border-radius: 20px;
+    border: 1px solid #4A148C;
+    color: #F0F0F0;
+    font-weight: 400;
+}
+
+/* GRID PORTOFOLIO */
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    text-align: left;
+}
+
+.project-card {
+    background-color: #1A1A1A;
+    padding: 25px;
+    border-radius: 10px;
+    border-left: 5px solid #E040FB;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(224, 64, 251, 0.3);
+}
+
+.project-card h4 {
+    color: #F0F0F0;
+    margin-top: 0;
+}
+
+/* FOOTER */
+footer {
+    background-color: #000000;
+    text-align: center;
+    padding: 20px;
+    font-size: 0.9em;
+    color: #707070;
+    border-top: 1px solid #4A148C;
+}
+
+/* RESPONSIF */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+    }
+    .nav-links {
+        margin-top: 10px;
+        padding: 0;
+        justify-content: center;
+    }
+    .hero h1 {
+        font-size: 2.5em;
+    }
+    .section {
+        padding: 50px 5%;
+    }
+}
